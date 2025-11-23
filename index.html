@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Özel Bir Sürpriz!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="login-container">
+        <h1>Neo? Morpheus Seni Bekliyor. 🤫</h1>
+        <p>Lütfen doğum günü sihirli şifreni gir:</p>
+        <input type="password" id="password-input" placeholder=""> 
+        <button onclick="checkPassword()">Giriş Yap</button>
+        <p id="error-message" class="hidden">Hata: Şifre yanlış. Erişim Reddedildi.</p>
+    </div>
+
+    <div id="surprise-container" class="hidden">
+        <h2 id="story-title">Mesaj Akışı Yükleniyor...</h2>
+        
+        <p id="story-content" class="story-text">Lütfen bekleyin...</p>
+        
+        <div class="navigation-controls">
+            <button id="prev-btn" onclick="prevText()" disabled><< Geri</button>
+            <span id="page-counter">[0 / 0]</span>
+            <button id="next-btn" onclick="nextText()">İleri >></button>
+        </div>
+
+        <p class="footer-text">Veri akışı güvence altına alındı.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
